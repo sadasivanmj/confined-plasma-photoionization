@@ -1,0 +1,91 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled extensions
+*.so
+*.pyd
+*.dll
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Pip / build
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ==========================
+# Scientific / Numerical
+# ==========================
+*.npy
+*.npz
+*.hdf5
+*.h5
+*.mat
+*.dat
+*.out
+*.log
+
+# Large raw data
+data/
+raw_data/
+
+# ==========================
+# Figures (keep scripts, ignore outputs)
+# ==========================
+figures/*.png
+figures/*.jpg
+figures/*.jpeg
+figures/*.pdf
+figures/*.svg
+
+# If you want to keep figure outputs tracked, comment above block.
+
+# ==========================
+# LaTeX / Manuscript (IGNORE ENTIRE FOLDER)
+# ==========================
+manuscript/
+
+# Or if your LaTeX is in root, ignore build files only:
+*.aux
+*.bbl
+*.blg
+*.brf
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# ==========================
+# OS / Editor junk
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# ==========================
+# Misc
+# ==========================
+*.tmp
+*.bak
+*.swp
