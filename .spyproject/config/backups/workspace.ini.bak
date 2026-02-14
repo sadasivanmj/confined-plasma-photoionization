@@ -1,0 +1,12 @@
+[workspace]
+restore_data_on_startup = True
+save_data_on_exit = True
+save_history = True
+save_non_project_files = False
+project_type = 'empty-project-type'
+recent_files = ['src\\normalization.py', 'argon_cross_section.py', 'validation\\phase.py', 'manuscript\\fig3_hydrogen_resonances.py', 'manuscript\\hydrogen_cross section.py', 'src\\potential.py', 'st.py', 'manuscript\\hydrogen_cross_section.py', 'manuscript\\fig1_potential.py', 'manuscript\\fig2_boundstate.py', 'manuscript\\argon_cross_section.py', 'manuscript\\cooper_minima_vs_mu.py', 'manuscript\\qusibound_free_argon.py', 'manuscript\\qusibound_confined_argon.py', 'manuscript\\confined_argon_cross_section.py', 'gifCross section.py', 'gif_slow.py', 'src\\atom_data.py', 'validation\\critical screening parameter.py', 'binding energy vs mu.py', 'free_argon.py', 'validation\\phaseshift.py', 'manuscript\\plot_exp_data.py', 'manuscript\\plot_ar_free.py', 'manuscript\\plot argon cross secttion.py', 'manuscript\\plot exp free ar.py', 'src\\bound.py', 'manuscript\\argon fere vs confined.py', 'haetmap.py', 'channel_resolved_cross_section.py', 'Argon critical mu.py']
+
+[main]
+version = 0.2.0
+recent_files = []
+

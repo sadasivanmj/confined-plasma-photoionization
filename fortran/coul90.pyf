@@ -1,0 +1,44 @@
+!    -*- f90 -*-
+! Note: the context of this file is case sensitive.
+
+python module coul90lib ! in 
+    interface  ! in :coul90lib
+        subroutine coul90(x,eta,xlmin,lrange,fc,gc,fcp,gcp,kfn,ifail) ! in :coul90lib:COUL90.FOR
+            double precision :: x
+            double precision :: eta
+            double precision :: xlmin
+            integer :: lrange
+            double precision dimension(101),intent(in,out) :: fc
+            double precision dimension(101),intent(in,out) :: gc
+            double precision dimension(101),intent(in,out) :: fcp
+            double precision dimension(101),intent(in,out) :: gcp
+            integer :: kfn
+            integer :: ifail
+            double precision :: paccq
+            integer :: nfp
+            integer :: npq
+            integer :: iexp
+            integer :: minl
+            double precision :: cf1
+            double precision :: p
+            double precision :: q
+            double precision :: f
+            double precision :: gamma
+            double precision :: wronsk
+            common /steed/ paccq,nfp,npq,iexp,minl
+            common /deset/ cf1,p,q,f,gamma,wronsk
+        end subroutine coul90
+        subroutine jwkb(x,eta,xl,fjwkb,gjwkb,iexp) ! in :coul90lib:COUL90.FOR
+            double precision :: x
+            double precision :: eta
+            double precision :: xl
+            double precision :: fjwkb
+            double precision :: gjwkb
+            integer :: iexp
+        end subroutine jwkb
+    end interface 
+end python module coul90lib
+
+! This file was auto-generated with f2py (version:1.26.4).
+! See:
+! https://web.archive.org/web/20140822061353/http://cens.ioc.ee/projects/f2py2e
